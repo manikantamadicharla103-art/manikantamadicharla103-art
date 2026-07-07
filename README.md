@@ -36,12 +36,12 @@ Computer Science Undergraduate | Python Full Stack Developer | Agentic AI Enthus
 
 ### Backend
 <p>
-<img src="https://skillicons.dev/icons?i=django,flask" />
+<img src="https://skillicons.dev/icons?i=django" />
 </p>
 
 ### Database
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite" />
+<img src="https://skillicons.dev/icons?i=mysql" />
 </p>
 
 ### Tools
