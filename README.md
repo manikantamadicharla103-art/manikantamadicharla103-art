@@ -63,42 +63,6 @@ Computer Science Undergraduate | Python Full Stack Developer | Agentic AI Enthus
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=manikantamadicharla103-art&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=manikantamadicharla103-art&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manikantamadicharla103-art&layout=compact&theme=tokyonight"/>
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=manikantamadicharla103-art&theme=onedark&row=1&column=6"/>
-</p>
-
----
-
-## 🎯 2026 Goals
-
-- ✅ Master Python
-- ✅ Become a Python Full Stack Developer
-- ✅ Learn Agentic AI Development
-- ✅ Build 20+ Real-World Projects
-- ✅ Contribute to Open Source
-- ✅ Strengthen DSA & Problem Solving
-- ✅ Land a Software Developer Role
-
----
-
 ## 🚀 Featured Projects
 
 - 💻 Python Notes
