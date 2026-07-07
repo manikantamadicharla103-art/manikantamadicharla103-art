@@ -26,27 +26,28 @@ Computer Science Undergraduate | Python Full Stack Developer | Agentic AI Enthus
 
 ### Languages
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,c" />
+  <img src="https://skillicons.dev/icons?i=python,java,c" />
 </p>
 
 ### Frontend
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,javascript,react" />
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,react" />
 </p>
 
 ### Backend
 <p>
-<img src="https://skillicons.dev/icons?i=django" />
+  <img src="https://skillicons.dev/icons?i=django" />
 </p>
 
 ### Database
 <p>
-<img src="https://skillicons.dev/icons?i=mysql" />
+  <img src="https://skillicons.dev/icons?i=mysql" />
 </p>
 
 ### Tools
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,Powerbi" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
 </p>
 
 ---
@@ -76,7 +77,7 @@ Computer Science Undergraduate | Python Full Stack Developer | Agentic AI Enthus
 ## 📈 Contribution Graph
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=manikantamadicharla103-art&theme=tokyo-night"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=manikantamadicharla103-art&theme=tokyo-night"/>
 </p>
 
 ---
