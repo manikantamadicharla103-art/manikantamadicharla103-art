@@ -46,7 +46,7 @@ Computer Science Undergraduate | Python Full Stack Developer | Agentic AI Enthus
 
 ### Tools
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,bash" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,Powerbi" />
 </p>
 
 ---
@@ -83,7 +83,7 @@ Computer Science Undergraduate | Python Full Stack Developer | Agentic AI Enthus
 
 ## 💡 Quote
 
-> **"Consistency beats intensity. Learn. Build. Share. Repeat."**
+> **"Write code that solves problems, not just programs."**
 
 ---
 
