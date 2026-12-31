@@ -14,7 +14,6 @@ Computer Science Undergraduate | Python Full Stack Developer | AI/ML Engineer | 
 
 - 🎓 Computer Science Undergraduate
 - 🐍 Learning **Python Full Stack Development**
-- 🤖 Exploring **Agentic AI** and AI-powered applications
 - 🐧 Linux User & Open Source Enthusiast
 - 🧩 Practicing **Data Structures & Algorithms**
 - 🚀 Building projects to improve my development skills
