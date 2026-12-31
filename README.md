@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Manikanta</h1>
 
 <h3 align="center">
-Computer Science Undergraduate | Python Full Stack Developer | Ml Engineer | Linux User
+Computer Science Undergraduate | Python Full Stack Developer | AI/ML Engineer | Linux User
 </h3>
 
 <p align="center">
