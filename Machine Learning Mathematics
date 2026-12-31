@@ -1,0 +1,88 @@
+# Machine Learning Mathematics – Learning Journey
+
+## About This Repository
+
+This repository documents my journey of learning the mathematical concepts required for Machine Learning and Artificial Intelligence.
+
+My goal is to understand mathematics from the basics and learn how each mathematical concept is applied in real-world Machine Learning algorithms.
+
+## Learning Roadmap
+
+### Phase 1: Mathematical Foundations
+- Basic Arithmetic
+- Fractions and Ratios
+- Algebra
+- Linear Equations
+- Functions and Graphs
+
+### Phase 2: Statistics
+- Mean, Median and Mode
+- Variance
+- Standard Deviation
+- Data Visualization
+
+### Phase 3: Probability
+- Basic Probability
+- Conditional Probability
+- Independent and Dependent Events
+- Bayes' Theorem
+- Random Variables
+- Expected Value
+- Probability Distributions
+- Python Simulations
+
+### Phase 4: Linear Algebra
+- Vectors
+- Matrices
+- Matrix Dimensions
+- Matrix Operations
+- Dot Product
+
+### Phase 5: Calculus
+- Limits and Continuity
+- Differentiation
+- Differentiation Rules
+- Power Rule
+- Chain Rule
+- Partial Derivatives
+- Gradients
+- Integration
+- Numerical Methods
+
+### Phase 6: Optimization and Advanced ML Mathematics
+- Weights and Biases
+- Loss Functions
+- Gradient Descent
+- Learning Rate
+- Convex Functions
+- Linear Programming
+- Maximum Likelihood Estimation
+- Curve Fitting
+- Fourier Transforms
+
+## My Learning Approach
+
+For every topic, I focus on:
+
+1. Understanding the concept in simple words.
+2. Learning mathematical formulas.
+3. Solving numerical examples step by step.
+4. Understanding graphs and visualizations.
+5. Connecting mathematics with Machine Learning.
+6. Implementing concepts using Python whenever useful.
+7. Practicing interview questions.
+
+## Technologies and Tools
+
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Jupyter Notebook
+- Git and GitHub
+
+## Objective
+
+To build strong mathematical foundations for Machine Learning, Deep Learning, and Artificial Intelligence.
+
+**Learning continuously, one concept at a time.**
