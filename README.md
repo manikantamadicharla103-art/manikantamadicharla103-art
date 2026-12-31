@@ -58,7 +58,7 @@ Computer Science Undergraduate | Python Full Stack Developer | AI/ML Engineer | 
 - Python Full Stack Development
 - React.js
 - Django
-- Agentic AI
+- AI/ML
 - Data Structures & Algorithms
 - Git & GitHub
 
